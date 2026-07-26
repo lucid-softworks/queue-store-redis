@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/queue-store-redis",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Atomic Lua-backed durable QueueStore for node-redis clients.",
   "keywords": [
     "javascript",
