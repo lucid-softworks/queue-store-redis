@@ -3,6 +3,10 @@
 An atomic Redis `QueueStore` for clients exposing the node-redis
 `sendCommand(string[])` contract.
 
+```sh
+npm install @lucid-softworks/queue-store-redis redis
+```
+
 ```ts
 import { createClient } from "redis";
 import { RedisQueueStore } from "@lucid-softworks/queue-store-redis";
